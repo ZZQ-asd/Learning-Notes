@@ -27,41 +27,16 @@ It is continuously maintained as a long-term record of learning, understanding, 
 | Academic Studies | University Courses, Study Notes, Knowledge Reviews |
 | Independent Research | Research Interests, Technical Exploration, Project Notes |
 
+## Course Notes
+
+[课程总览](00%20课程总览.md) · [Python](01%20%20Programming/Python/00%20Python%20目录.md) · [Java](01%20%20Programming/Java/00%20Java%20目录.md) · [线性代数](02%20%20Mathematics/Linear-Algebra/00%20线性代数%20目录.md) · [高等数学](02%20%20Mathematics/Calculus/00%20高等数学%20目录.md)
+
 ## Repository Structure
 
-```text
-Learning-Notes/
-│
-├── Mathematics/
-│   ├── Calculus/
-│   └── Linear-Algebra/
-│
-├── Computer-Science/
-│   ├── Algorithms/
-│   └── Data-Structures/
-│
-├── Programming/
-│   ├── Python/
-│   ├── Java/
-│   └── Software-Engineering/
-│
-├── English/
-│   ├── CET-4/
-│   └── Vocabulary/
-│
-├── University-Courses/
-│
-├── Research/
-│
-├── Projects/
-│
-├── Resources/
-│
-├── README.md
-└── .gitignore
-```
-
-*The structure will evolve as new subjects and research interests emerge.*
+| Directory | Subjects |
+|---|---|
+| `01  Programming/` | Python, Java |
+| `02  Mathematics/` | Linear Algebra, Calculus |
 
 ## Learning Philosophy
 
